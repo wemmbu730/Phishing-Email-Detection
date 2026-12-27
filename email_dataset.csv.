@@ -1,0 +1,6 @@
+Phishing-Email-Detection/
+│
+├── README.md
+├── Requirements.txt
+├── phishing_detection.py
+└── email_dataset.csv
